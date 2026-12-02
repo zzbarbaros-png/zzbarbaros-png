@@ -10,6 +10,8 @@ Nearly three decades in tourism, from airport guide to area manager. I build and
 - CV website: [zzbarbaros-png.github.io](https://zzbarbaros-png.github.io/)
 - Türkçe CV: [zzbarbaros-png.github.io/tr](https://zzbarbaros-png.github.io/tr/)
 
+- LinkedIn: [barbarosgokmen](https://www.linkedin.com/in/barbarosgokmen/)
+
 ## Currently exploring
 
 - GitHub Pages, Codespaces and Actions
